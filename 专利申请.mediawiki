@@ -70,3 +70,11 @@ https://www.cnblogs.com/xiaohuahua108/p/6024182.html
 本文的源码百度云链接为：链接：http://pan.baidu.com/s/1kV9ClIR 密码：mv2n
 
 谢谢大家观看。哈哈。
+
+
+【CNTK】CNTK学习笔记之图像识别-树叶识别Train and Test
+
+https://blog.csdn.net/bless2015/article/details/52327614?fps=1&locationNum=7
+
+
+YOLOv3树叶识别实践
