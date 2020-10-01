@@ -1,3 +1,14 @@
+![](https://ss1.bdstatic.com/70cFuXSh_Q1YnxGkpoWK1HF6hhy/it/u=3671710788,2275082259&fm=26&gp=0.jpg)
+
+
+https://gs.aliyun.com/?spm=5176.12901015.0.i12901015.4a8f525cOuC1s5
+
+计算机软件著作权登记
+
+https://tm.aliyun.com/channel/copyright_page?spm=5176.15025397.J_8462863980.21.194f31f93VlMPF
+
+
+
 #  机器学习实战-----八大分类器识别树叶带源码
 https://www.cnblogs.com/xiaohuahua108/p/6024182.html
 
