@@ -1,4 +1,4 @@
-机器学习实战-----八大分类器识别树叶带源码
+#  机器学习实战-----八大分类器识别树叶带源码
 https://www.cnblogs.com/xiaohuahua108/p/6024182.html
 
 
@@ -72,7 +72,7 @@ https://www.cnblogs.com/xiaohuahua108/p/6024182.html
 谢谢大家观看。哈哈。
 
 
-【CNTK】CNTK学习笔记之图像识别-树叶识别Train and Test
+#  CNTK学习笔记之图像识别-树叶识别Train and Test
 
 https://blog.csdn.net/bless2015/article/details/52327614?fps=1&locationNum=7
 
