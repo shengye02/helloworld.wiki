@@ -27,9 +27,14 @@ https://www.cnblogs.com/xiaohuahua108/p/6024182.html
 
  
 
- 
+ #个人怎么开始进行专利申请
+https://www.zhihu.com/question/348941178/answer/870890808
 
- 
+国家知识产权局
+http://www.cnipa.gov.cn/
+http://cponline.cnipa.gov.cn/
+CPC客户端离线升级包(2020-08-22)
+http://cponline.cnipa.gov.cn/tooldown/5136.jhtml
 
  
 
