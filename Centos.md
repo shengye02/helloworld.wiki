@@ -48,3 +48,8 @@ gitea宝塔插件 GiteaForBt 宝塔git社区服务器插件比gitlab更轻量的
 
 #  Sentris 白菜价VPS + KcpTun加速，科学上网不求人
 https://www.sheyilin.com/2016/02/sentris_vps/
+
+
+# 在 Oracle Cloud 搭建終身免費 VPN 服務
+https://www.jkg.tw/p3163/
+
