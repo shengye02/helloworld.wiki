@@ -134,7 +134,24 @@ http://xzcipr.com/chofn/zl/index.html
 
 #  国家知识产权局
 http://www.sipo.gov.cn/
+
 http://cpquery.cnipa.gov.cn/
+
+#在中华人民共bai和国国家知识du产权局网站里，进行zhi专利查询，需要进行如下几步：
+
+1、登dao陆国家知识产权局网站国家知识产权局网站；
+
+2、点击页面右侧的“公众查询”
+
+
+# 在浏览器中输入www.sipo.gov.cn，
+
+或点击bai网页链接，
+
+进入中华人民共和国国家知识产du权局网站；
+
+打开首页后zhi，点击右下方“专利”栏中的“专利检索”
+
 
 
 发明专利
