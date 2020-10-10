@@ -84,3 +84,7 @@ systemctl restart docker.service
 完成后，查看是否启动正常，并且可以看到版本信息
 
 [root@docker system]# docker version
+
+
+# AriaNG——高颜值的Aria2 WebUI
+http://www.senra.me/ariang-a-beautiful-aria2-webui-front-end/
