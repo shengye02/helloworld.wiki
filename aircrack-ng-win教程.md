@@ -19,3 +19,8 @@ https://blog.csdn.net/qq_36119192/article/details/84254622?utm_medium=distribute
 对抓取到的cap包进行暴力破解：aircrack-ng  -w  password.txt  -b BC:46:99:3D:66:D6 tplink-01.cap 
 
 查看无线网卡名字：iwconfig   或者  ifconfig  -a   都可以
+
+
+#  使用Aircrack-ng进行wifi渗透
+
+https://www.jianshu.com/p/fd16236057df
