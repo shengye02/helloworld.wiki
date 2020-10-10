@@ -63,3 +63,24 @@ WantedBy=multi-user.target
 4. 使用 WebUI
 
 接下来就可以使用 Web UI 进行操作，下载和管理文件了。
+
+
+# 【Docker】/usr/bin/docker-current: Cannot connect to the Docker daemon at unix
+
+https://blog.csdn.net/imliuqun123/article/details/95212714
+
+解决办法：
+
+/lib/systemd/system/docker.service文件（确保万无一失，先备份一份）
+ 
+
+原文件部分内容：
+其他参数不变，重启docker
+
+systemctl daemon-reload
+
+systemctl restart docker.service
+
+完成后，查看是否启动正常，并且可以看到版本信息
+
+[root@docker system]# docker version
