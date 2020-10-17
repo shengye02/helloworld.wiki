@@ -1,3 +1,104 @@
+
+
+一个Aria2新的更好用的Web前端：AriaNg安装教程
+https://www.moerats.com/amp/255/
+
+
+
+	https://jike.info/topic/2194/%E4%B8%80%E4%BA%9B%E6%AF%94%E8%BE%83%E5%A5%BD%E7%94%A8%E7%9A%84%E7%94%B5%E5%AD%90%E4%B9%A6%E7%BD%91%E7%AB%99%E6%B1%87%E6%80%BB/2
+	##	一些比较好用的电子书网站汇总
+		SaltyLeo 🍌🍌 2020年7月27日 下午10:05 
+		最近发现找书变得异常的困难了，为了方便其他人，我把我平时常用的一些搜书网站汇总在这篇文章了，这些网站大部分都可以直接下载，少部分是度盘链接。其他渠道找不到的书，可以试着在这些网站上搜寻，新书就不用找了，网上肯定没有的。
+
+		source: https://tstrs.me/1475.html
+
+		恩京的书房
+		爱下电子书
+		vol.moe
+		书格
+		Ebook
+		salttiger
+		ZLibrary
+		Libgen
+		图灵社区
+		好读
+		pdfdrive
+		
+		
+	https://blog.liyuans.com/
+	新手教程：Docker 安装 MTProxy 并推广自己的 Telegram 频道 / 群组
+	Jan 15,2019 in 教程 read (6946)
+
+	BGPlayer in 1hour 绝赞速成班
+	https://ccav.me/bgplayer-in-1hour.html
+	What is BGP ?
+	觉得自己活得太长就把 wikipedia..ccna..ccnp.. 全部看完～
+	我们非常粗暴的理解成 Bring your own IP to IDC 即可.	
+
+
+	https://www.forece.net/
+	使用 PYTHON 批量自动上传 YOUTUBE 视频
+	最近弄 Youtube 频道，感觉很累，一致手动上传，修改标题，修改 Description。然后就开始在网上找，看看有没有什么自动化工具。没想到还真让我看到了希望。在 Github 找到个 Youtube-upload 的项目。基于 Python 写出来的 Youtube API 项目。根据官方文档，看了下使用说明，看起来还挺简单的。不过你需要有 Python 环境先。或者在 Linux 或 MacOS 环境。
+
+
+	在 CentOS 7 上安装 Python3.8 版本
+
+	https://www.senra.me/
+	365cent发表在《PrivateBin——搭建你的在线私密剪贴板(开源版PasteBin)》
+	banana发表在《AriaNG——高颜值的Aria2 WebUI》
+	Senra发表在《使用MultiCraft面板搭建MineCraft服务器》
+	Senra发表在《H5ai——一个强大美观的目录列表程序》
+	Senra发表在《Aria2+Plex实现支持离线下载的小型私人视频云盘》
+	Senra发表在《AriaNG——高颜值的Aria2 WebUI》
+	Senra发表在《下载工具系列——rTorrent (轻量级优秀BT/PT客户端)》
+	Senra发表在《自建云盘系列——Cloudreve(树洞外链作者的又一力作)》
+	Senra发表在《自建云盘系列——Pydio (原AjaXplorer)》
+	Senra发表在《H5ai——一个强大美观的目录列表程序》
+	Senra发表在《Docker管理面板系列——Shipyard(已经停止维护)》
+	Senra发表在《使用MultiCraft面板搭建MineCraft服务器》
+	Power +发表在《Centos6安装DirectAdmin》
+	Power +发表在《Centos6安装DirectAdmin》
+	Senra发表在《内网穿透系列——frp （新一代高性能内网穿透工具）》
+
+
+	centos 一键安装 Aria2 &管理脚本
+	https://www.cnblogs.com/kjcy8/p/11572804.html
+
+
+	centos 一键安装 Aria2 &管理脚本
+	https://www.icode9.com/content-3-464768.html
+
+
+	赵新朋:我的个人学习笔记
+
+	https://www.zhaoxinpeng.com/447.html
+
+
+	一键Linux远程桌面，支持浏览器随时直接访问
+	https://www.zhaoxinpeng.com/435.html
+
+
+
+	著作权归作者所有。
+	商业转载请联系作者获得授权，非商业转载请注明出处。
+	作者：免贵姓操
+	链接：https://blog.iszoc.com/2785.html
+	来源：https://blog.iszoc.com/
+
+	https://github.com/mayswind/AriaNg/releases
+
+
+	外网面板地址: http://211.140.94.26:8888/fd4e5100
+	内网面板地址: http://192.168.100.112:8888/fd4e5100
+	username: yki7swba
+	password: 85d201f4
+	If you cannot access the panel,
+
+	#good do
+	一个Aria2新的更好用的Web前端：AriaNg安装教程
+	https://www.moerats.com/amp/255/
+
+
 # centos 一键安装 Aria2 &管理脚本
   https://blog.csdn.net/shaozuo133/article/details/79060541
 
