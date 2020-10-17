@@ -1,9 +1,24 @@
 
 
-一个Aria2新的更好用的Web前端：AriaNg安装教程
-https://www.moerats.com/amp/255/
+# 一个Aria2新的更好用的Web前端：AriaNg安装教程
+     https://www.moerats.com/amp/255/
 
 
+	Aria2 简单配置信息：
+
+	 地址   : 211.140.94.26
+	 端口   : 6800
+	 密码   : 15cf4de0fdb593414481
+	 目录   : /usr/local/caddy/www/aria2/Download
+
+	[信息] Aria2 启动成功 !
+	[root@localhost home]#
+         #===============================================
+	外网面板地址: http://211.140.94.26:8888/fd4e5100
+	内网面板地址: http://192.168.100.112:8888/fd4e5100
+	username: yki7swba
+	password: 85d201f4
+	If you cannot access the panel,
 
 	https://jike.info/topic/2194/%E4%B8%80%E4%BA%9B%E6%AF%94%E8%BE%83%E5%A5%BD%E7%94%A8%E7%9A%84%E7%94%B5%E5%AD%90%E4%B9%A6%E7%BD%91%E7%AB%99%E6%B1%87%E6%80%BB/2
 	##	一些比较好用的电子书网站汇总
@@ -87,12 +102,6 @@ https://www.moerats.com/amp/255/
 
 	https://github.com/mayswind/AriaNg/releases
 
-
-	外网面板地址: http://211.140.94.26:8888/fd4e5100
-	内网面板地址: http://192.168.100.112:8888/fd4e5100
-	username: yki7swba
-	password: 85d201f4
-	If you cannot access the panel,
 
 	#good do
 	一个Aria2新的更好用的Web前端：AriaNg安装教程
