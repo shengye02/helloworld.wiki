@@ -1,4 +1,6 @@
 
+# Ubuntu18.10下搭建Aria2+Aria-Ng下载
+   https://www.jianshu.com/p/3bb3b025aa28
 
 # 一个Aria2新的更好用的Web前端：AriaNg安装教程
      https://www.moerats.com/amp/255/
