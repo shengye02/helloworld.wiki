@@ -1,4 +1,9 @@
 
+
+2分钟教程Aria2+AriaNg：搭建一个下载速度超过迅雷的下载器
+https://haokan.baidu.com/v?pd=wisenatural&vid=10925182370876880186
+
+
 # Ubuntu18.10下搭建Aria2+Aria-Ng下载
    https://www.jianshu.com/p/3bb3b025aa28
 
