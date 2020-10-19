@@ -1,0 +1,988 @@
+
+https://archive.org/about/
+https://www.hxcpp18.com/?id=15784
+
+
+https://nyaa.si/
+
+
+在线观看美国电视新闻节目
+编辑： 卿本佳人 时间： 2009-06-28 • 02:59 3 条评论分享
+嚷着anti cnn的ccav电视观众们，我觉得非常有必要收看一下敌台，那样子人生才算完整。可怜的Youtube，没有你，还真少了不少活色生香的乐趣。
+
+
+
+一、网站在线播放
+
+abc: http://abcnews.go.com/Video/playerIndex
+
+cbs: http://www.cbsnews.com/video/
+
+fox: http://www.foxnews.com/video/index.html
+
+nbc: http://www.msnbc.msn.com/id/21134540/vp/3677250
+
+另推荐the daily show: http://www.thedailyshow.com/，以时事评论为主的脱口秀，有嘉宾参与。
+
+saterday night live: http://www.nbc.com/Saturday_Night_Live/，包含表演和名人模仿的秀。
+
+二、youtube播放
+
+ap(美联社): http://www.youtube.com/user/AssociatedPress/，每天有大量更新。
+
+reuters: http://www.youtube.com/user/ReutersVideo/
+
+cspan: http://www.youtube.com/user/CSPAN/，有美国总统辩论的完整版。
+
+cbs: http://www.youtube.com/user/CBS/
+
+
+ 
+wsj: http://www.youtube.com/user/WSJDigitalNetwork/
+
+对于这些内容，也可以通过google reader订阅rss。
+
+三、使用媒体播放器播放，直接打开URL
+
+cnn: http://www.cnn.com/video/live/cnnlive_1.asx
+
+cspan: http://play.rbn.com/play.asx?url=cspan/cspan/wmlive/cspan1v.asf&proto=mms?mswmext=.asx
+
+fox: http://www.streamick.com/asx2/fox8.asx
+
+nbc: http://msnbc.wmod.llnwd.net/a275/e1/video/100/vh.asf
+
+bbc: http://news.bbc.co.uk/media/avdb/news/world/video/157000/bb/157665_16x9_bb.asx
+
+四、tvants直播
+
+下载并安装：www.tvants.com
+
+搜索频道，注意质量尽可能在80以上，速率在200以上，观众越多越好，因为是采用p2p传输的。
+
+双击搜索结果中的频道，则自动添加到频道列表并打开。缓冲时有广告，完成后可以全屏播放。
+
+推荐频道：bbc和cnn，其中CNN的信号非常稳定。
+
+也可以自己添加频道，加入http协议的直播地址，或者mms协议的流媒体，或者tvants自定义的频道。
+
+可以用搜索引擎搜索tvants和频道名称。
+
+有一些频道的码流非常大，比如3tv的高清演示频道earth，分辨率达到1024，码流达1M，但是由于用户多，非常稳定。（来源）
+
+
+#  101-99
+	https://107.155.199.2:8078/?console=openvz&novnc=1&vmid=211&node=leonard&UserName=zhen64@pve&CSRFPreventionToken=5F620EDF%3AlbeWY6Iq2xicPf15rd8i0qw%2F1gM&oticket=PVE%3Azhen64%40pve%3A5F620EDF%3A%3AKQGVJAmzQ2UU%2Bw%2FNZVfJinx658t5vON03pebKbayDt5Psv2TODmGrqIPmFlKo5IH5QJZbngfeiunvWK9Ebvvrw8IwupVjs25BnL4KCmpforjbXYHaU3i5Vr9dWVX8MreVi94IXe7J6T8t551pQZNWODU%2BkLNWHmHUdxqlc10hM%2BoRbSAYYThwTqD3rfik%2B86PVTQ4%2FDyY%2BlYfYfbrux25BkNCTzTpBIDplY8inmUQz7s%2FxB97HH3MSemBZGB4oRaFJYxCTreJol%2F%2F%2FpBzQX1%2Bjw%2FrHAdTmQNjjZ8EI7wL9B60REh1wI%2FLRJdZPLdQnloQT29sJGe4mGScbcS%2FNDLlA%3D%3D
+
+	 
+
+
+
+
+	Aircrack-ng 1.6版本 Centos7和mac安装
+	https://blog.csdn.net/wank1259162/article/details/104875834
+
+
+	linux下使用Aircrack
+	https://www.dazhuanlan.com/2019/12/13/5df30b2d0f3cb/?__cf_chl_jschl_tk__=78c32927d36455acc3c6c947a6f815dac504a71b-1600260650-0-AWmDvXv-JtVNvLtmMzk_nG2RVwEYiE1ETSMseZ84uTVqdrJARTXw93-sjP9fhYSI3jWaHn5J7oh5TcpjWSLP7UM20GTanmKhT2AQ2xPyJoeFO_7xzvmT9scJ6les4hDGe7Dl7asu-iKQgvJIz6eU4jcRBer8Hd1BdAeIV3EVTiTf5R68hjmCa5wj7CUeI2SL0HbULiY31vcYYCAfYbl2HuggawHi9uRGOzimfUWvLRmuESnbFb4FnCrmebRCb3jlOTeHPH9iQhyYaV3GDDVcyVs_go89cFd48yCNkV0ra1sG2U1pT92e5WJ6YRn_aB6KkA
+
+	ifconfig
+	sudo airmon-ng start wlp0s26u1u2
+	sudo airodump-ng wlp0s26u1u2mon
+
+
+	15 Best WiFi Hacking Apps for Android in 2020
+	https://techrrival.com/best-wifi-hacking-apps-android/
+
+
+	超赞的 Linux 软件
+	https://github.com/alim0x/Awesome-Linux-Software-zh_CN/tree/33449918f2c34bc6de3765bbba68cbfe9e1cddf5#centos
+
+
+	du -h --max-depth=1
+
+
+	国内节点Ping的速度
+	63.223.86.78
+
+
+	实用教程
+	Centos 7安装Transmission教程
+	https://www.geekersq.cc/2019/04/transmission/
+
+	Telegram 频道：Newlearnerの自留地 导航页
+	https://www.newlearner.site/2019/12/15/newlearnerchannel.html
+
+
+
+	一键Linux远程桌面，支持浏览器随时直接访问
+
+	https://www.zhaoxinpeng.com/447.html
+
+	elegram 频道：Newlearnerの自留地 导航页
+	https://www.newlearner.site/category/useful-tools
+
+
+	https://www.jinbo123.com/
+
+
+	如何挂PT: CentOS 7安装配置美化Transmission
+	https://ylface.com/server/431
+
+	爱游博客
+	https://www.vipiu.net/
+
+
+
+	http://www.dxyjj.com/2258.html
+	http://www.yunziyuan.com.cn/soft
+
+	Receive SMS Online for FREE：https://www.receive-sms-online.info
+	Receive a SMS Online：https://receive-a-sms.com
+	Free SMS Numbers Online：https://smsnumbersonline.com
+	Receive SMS online for Free：https://sms-online.co/receive-free-sms
+	Receive-SMS：https://receive-sms.com
+	Receive FREE SMS online：http://receivefreesms.com
+	RECEIVE SMS ONLINE：https://www.receivesmsonline.net
+	Free Online Phone：https://www.freeonlinephone.org
+	Receive SMS Online：http://receive-sms-online.com
+	TextNow：https://www.textnow.com
+	Textfree：https://www.pinger.com/text-free
+	SELLAITE：http://sms.sellaite.com
+	Twilio：https://www.twilio.com
+
+
+
+	#=================================================================================================
+	卸载
+	1.使用xshell链接服务 进入服务器
+	sudo wget http://download.bt.cn/install/bt-uninstall.sh
+	2.执行脚本
+	sudo sh bt-uninstall.sh
+
+	#=================================================================================================
+	1.安装
+	sudo wget -O install.sh http://download.bt.cn/install/install-ubuntu_6.0.sh && sudo bash install.sh
+
+
+	http://http://195.123.212.102//CRMEB/public/install
+
+	http://195.123.212.102//CRMEB/public/install
+
+	http://195.123.212.102/public/install
+
+	#-----------------------------------------------------------------------------------
+
+
+	v2ray  info
+	1.
+	Group: A
+	IP: 63.223.86.78
+	Port: 11180
+	TLS: 关闭
+	UUID: 2847f678-ff35-11ea-a5e7-77f49df29969
+	Alter ID: 16
+	Network: tcp
+
+	vmess://eyJ2IjogIjIiLCAicHMiOiAiIiwgImFkZCI6ICI2My4yMjMuODYuNzgiLCAicG9ydCI6IDExMTgwLCAiYWlkIjogMTYsICJ0eXBlIjogIiIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogIjI4NDdmNjc4LWZmMzUtMTFlYS1hNWU3LTc3ZjQ5ZGYyOTk2OSIsICJ0bHMiOiAibm9uZSJ9
+
+	Tip: 同一Group的节点传输方式,端口配置,TLS等设置相同
+	[root@CT211 ~]#
+
+
+	CRMEB商城
+
+
+
+	Geek 极客影院是一个免费的在线观影系统，
+	本网站内容使用Python爬虫技术收集于互联网上公开资源，
+	提供最优质的web界面服务，但不提供也不参与影片档案录制、
+	下载、上传、储存。本站资源永久免费共享、
+	无需安装任何插件、免注册登入、无隐藏恶意（挖矿）软体，欢迎影迷安心浏览观赏。
+	https://github.com/kangvcar/GeekMovie
+
+
+	About
+	CRMEB商城系统是基于ThinkPhp6.0+Vue开发的一套新零售移动电商系统，
+	CRMEB系统就是集客户关系管理+营销电商系统，能够快速积累客户、会员数据分析、智能转化客户、 
+	有效提高销售、会员维护、网络营销的一款企业应用，
+	包含商城、拼团、砍价、秒杀、优惠券、积分、分销等功能，更适合企业二次开发；
+
+	https://github.com/yangfengfang/education
+
+	https://github.com/wuxiumu/CRMEB
+
+	https://github.com/crmeb/CRMEB_WechatApplet
+
+
+
+	https://233boy.github.io/tools/json.html#eyJvdXRib3VuZHMiOlt7InByb3RvY29sIjoidm1                                                                                                             lc3MiLCJzZXR0aW5ncyI6eyJ2bmV4dCI6W3siYWRkcmVzcyI6IjE5NS4xMjMuMjEyLjEwMiIsInBvcnQ                                                                                                             iOjY0ODEzLCJ1c2VycyI6W3siaWQiOiI4Zjk1YWQ3MS04ODZhLTQxNmItOTc0ZC1hNjFiMjYxMjIxZDE                                                                                                             iLCJhbHRlcklkIjowLCJzZWN1cml0eSI6ImF1dG8ifV19XX0sIm11eCI6eyJlbmFibGVkIjp0cnVlfX0                                                                                                             seyJwcm90b2NvbCI6ImZyZWVkb20iLCJzZXR0aW5ncyI6e30sInRhZyI6ImRpcmVjdCJ9LHsicHJvdG9                                                                                                             jb2wiOiJibGFja2hvbGUiLCJzZXR0aW5ncyI6e30sInRhZyI6ImJsb2NrZWQifSx7InByb3RvY29sIjo                                                                                                             iZG5zIiwidGFnIjoiZG5zLW91dCJ9XSwiaW5ib3VuZHMiOlt7InBvcnQiOiIxMDk5IiwicHJvdG9jb2w                                                                                                             iOiJkb2tvZGVtby1kb29yIiwic2V0dGluZ3MiOnsibmV0d29yayI6InRjcCx1ZHAiLCJ0aW1lb3V0Ijo                                                                                                             wLCJmb2xsb3dSZWRpcmVjdCI6dHJ1ZX0sInNuaWZmaW5nIjp7ImVuYWJsZWQiOnRydWUsImRlc3RPdmV                                                                                                             ycmlkZSI6WyJodHRwIiwidGxzIl19fSx7InBvcnQiOjIxMzMsInRhZyI6ImRucy1pbiIsInByb3RvY29                                                                                                             sIjoiZG9rb2RlbW8tZG9vciIsInNldHRpbmdzIjp7ImFkZHJlc3MiOiIxMTkuMjkuMjkuMjkiLCJwb3J                                                                                                             0Ijo1MywidGltZW91dCI6MCwibmV0d29yayI6InRjcCx1ZHAifX0seyJwb3J0IjoyMzMzLCJwcm90b2N                                                                                                             vbCI6InNvY2tzIiwic2V0dGluZ3MiOnsiYXV0aCI6Im5vYXV0aCIsInVkcCI6dHJ1ZX19LHsicG9ydCI                                                                                                             6NjY2NiwicHJvdG9jb2wiOiJodHRwIiwic2V0dGluZ3MiOnsiYXV0aCI6Im5vYXV0aCIsInVkcCI6dHJ                                                                                                             1ZX19XSwiZG5zIjp7InNlcnZlcnMiOlt7ImFkZHJlc3MiOiIxMTkuMjkuMjkuMjkiLCJwb3J0Ijo1Myw                                                                                                             iZG9tYWlucyI6WyJnZW9zaXRlOmNuIl0sImV4cGVjdElQcyI6WyJnZW9pcDpjbiJdfSx7ImFkZHJlc3M                                                                                                             iOiIxLjEuMS4xIiwicG9ydCI6NTMsImRvbWFpbnMiOlsiZ2Vvc2l0ZTpnZW9sb2NhdGlvbi0hY24iXX0                                                                                                             sIjguOC44LjgiLCJsb2NhbGhvc3QiXX0sInJvdXRpbmciOnsiZG9tYWluU3RyYXRlZ3kiOiJJUE9uRGV                                                                                                             tYW5kIiwicnVsZXMiOlt7InR5cGUiOiJmaWVsZCIsImluYm91bmRUYWciOlsiZG5zLWluIl0sIm91dGJ                                                                                                             vdW5kVGFnIjoiZG5zLW91dCJ9LHsidHlwZSI6ImZpZWxkIiwiaXAiOlsiZ2VvaXA6cHJpdmF0ZSJdLCJ                                                                                                             vdXRib3VuZFRhZyI6ImJsb2NrZWQifSx7InR5cGUiOiJmaWVsZCIsImlwIjpbImdlb2lwOmNuIl0sIm9                                                                                                             1dGJvdW5kVGFnIjoiZGlyZWN0In0seyJ0eXBlIjoiZmllbGQiLCJkb21haW4iOlsiZ2Vvc2l0ZTpjbiJ                                                                                                             dLCJvdXRib3VuZFRhZyI6ImRpcmVjdCJ9XX19
+
+
+	https://233boy.github.io/tools/json.html#eyJvdXRib3VuZHMiOlt7InByb3RvY29sIjoidm1                                                                                                             lc3MiLCJzZXR0aW5ncyI6eyJ2bmV4dCI6W3siYWRkcmVzcyI6IjE5NS4xMjMuMjEyLjEwMiIsInBvcnQ                                                                                                             iOjY0ODEzLCJ1c2VycyI6W3siaWQiOiI4Zjk1YWQ3MS04ODZhLTQxNmItOTc0ZC1hNjFiMjYxMjIxZDE                                                                                                             iLCJhbHRlcklkIjowLCJzZWN1cml0eSI6ImF1dG8ifV19XX0sIm11eCI6eyJlbmFibGVkIjp0cnVlfX0                                                                                                             seyJwcm90b2NvbCI6ImZyZWVkb20iLCJzZXR0aW5ncyI6e30sInRhZyI6ImRpcmVjdCJ9LHsicHJvdG9                                                                                                             jb2wiOiJibGFja2hvbGUiLCJzZXR0aW5ncyI6e30sInRhZyI6ImJsb2NrZWQifSx7InByb3RvY29sIjo                                                                                                             iZG5zIiwidGFnIjoiZG5zLW91dCJ9XSwiaW5ib3VuZHMiOlt7InBvcnQiOiIxMDk5IiwicHJvdG9jb2w                                                                                                             iOiJkb2tvZGVtby1kb29yIiwic2V0dGluZ3MiOnsibmV0d29yayI6InRjcCx1ZHAiLCJ0aW1lb3V0Ijo                                                                                                             wLCJmb2xsb3dSZWRpcmVjdCI6dHJ1ZX0sInNuaWZmaW5nIjp7ImVuYWJsZWQiOnRydWUsImRlc3RPdmV                                                                                                             ycmlkZSI6WyJodHRwIiwidGxzIl19fSx7InBvcnQiOjIxMzMsInRhZyI6ImRucy1pbiIsInByb3RvY29                                                                                                             sIjoiZG9rb2RlbW8tZG9vciIsInNldHRpbmdzIjp7ImFkZHJlc3MiOiIxMTkuMjkuMjkuMjkiLCJwb3J                                                                                                             0Ijo1MywidGltZW91dCI6MCwibmV0d29yayI6InRjcCx1ZHAifX0seyJwb3J0IjoyMzMzLCJwcm90b2N                                                                                                             vbCI6InNvY2tzIiwic2V0dGluZ3MiOnsiYXV0aCI6Im5vYXV0aCIsInVkcCI6dHJ1ZX19LHsicG9ydCI                                                                                                             6NjY2NiwicHJvdG9jb2wiOiJodHRwIiwic2V0dGluZ3MiOnsiYXV0aCI6Im5vYXV0aCIsInVkcCI6dHJ                                                                                                             1ZX19XSwiZG5zIjp7InNlcnZlcnMiOlt7ImFkZHJlc3MiOiIxMTkuMjkuMjkuMjkiLCJwb3J0Ijo1Myw                                                                                                             iZG9tYWlucyI6WyJnZW9zaXRlOmNuIl0sImV4cGVjdElQcyI6WyJnZW9pcDpjbiJdfSx7ImFkZHJlc3M                                                                                                             iOiIxLjEuMS4xIiwicG9ydCI6NTMsImRvbWFpbnMiOlsiZ2Vvc2l0ZTpnZW9sb2NhdGlvbi0hY24iXX0                                                                                                             sIjguOC44LjgiLCJsb2NhbGhvc3QiXX0sInJvdXRpbmciOnsiZG9tYWluU3RyYXRlZ3kiOiJJUE9uRGV                                                                                                             tYW5kIiwicnVsZXMiOlt7InR5cGUiOiJmaWVsZCIsImluYm91bmRUYWciOlsiZG5zLWluIl0sIm91dGJ                                                                                                             vdW5kVGFnIjoiZG5zLW91dCJ9LHsidHlwZSI6ImZpZWxkIiwiaXAiOlsiZ2VvaXA6cHJpdmF0ZSJdLCJ                                                                                                             vdXRib3VuZFRhZyI6ImJsb2NrZWQifSx7InR5cGUiOiJmaWVsZCIsImlwIjpbImdlb2lwOmNuIl0sIm9                                                                                                             1dGJvdW5kVGFnIjoiZGlyZWN0In0seyJ0eXBlIjoiZmllbGQiLCJkb21haW4iOlsiZ2Vvc2l0ZTpjbiJ                                                                                                             dLCJvdXRib3VuZFRhZyI6ImRpcmVjdCJ9XX19
+
+	 V2Ray 客户端使用教程: https://233v2.com/post/4/
+
+
+	https://www.jianshu.com/p/c36c84d16783
+
+
+	===============================================
+	https://github.com/crmeb/CRMEB/blob/master/readme/%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.md
+
+	https://gitee.com/jpshop/jpshop
+	jpshop微商城小程序（含社区团购插件）
+
+	jpshop小程序微商城-小程序端PHPApache-2.0
+
+
+	商城+垃圾分类回收+凯易币转账+直播（总平台，不区分区域）TP6+WX
+	https://github.com/lovekk/kaiyi_top
+	About
+
+
+	如花商城后台+前端；element+vue+uniapp
+	https://github.com/baok1592/ruhua_vue
+	如花商城是基于Thinkphp6+uniapp+element开发的一套新零售移动电商系统，
+	采用三端分离。 功能包含商城、优惠券、分销、拼团、限时折扣、积分等功能，
+	更适合企业二次开发； 微信小程序端，微信公众号端，APP端。 
+	匆匆上线，还有很多不完善，疯狂迭代中...
+
+
+	https://github.com/pengyaxiong/liveshop
+
+	WoSmart多商户直播电商系统
+	https://github.com/bingstory/wosmart_liveshop_b2b2c
+
+	来客电商 可去LOGO 免费商用
+	https://github.com/Laiketui/Laiketui
+
+	=================================================================
+	原生小程序开发--直播导购商城
+	https://github.com/Simingchen/min-app-mall
+
+	socket.io
+	二维码qrcode
+	微信支付
+	如果这个项目对你有用，请 start 一下哦
+
+	=================================================================
+
+
+	商城（包含直播）APP
+	https://github.com/Mosesthetencommandments/xsq_app
+
+
+	https://github.com/WillCoco/liveMall
+	liveMall
+	直播商城
+
+	CRMEB小程序商城前端
+	CRMEB后端程序下载地址
+	https://github.com/crmeb/CRMEB/blob/master/readme/%E5%89%8D%E7%AB%AF%E4%B8%8B%E8%BD%BD%E5%9C%B0%E5%9D%80.md
+
+
+
+
+	来客电商 可去LOGO 免费商用
+	https://github.com/Laiketui/Laiketui
+
+	状态:	正在连接 192.168.100.112:21...
+	状态:	连接建立，等待欢迎消息...
+	状态:	明文 FTP 不安全。请切换到 FTP over TLS。
+	命令:	USER shen
+	响应:	331 Please specify the password.
+	命令:	PASS *******
+	响应:	530 Login incorrect.
+	错误:	严重错误: 无法连接到服务器
+
+
+
+	80
+	80
+	10086
+
+	195.123.212.102
+
+	ubuntu进行apt-get时候出现Package ssh is not available, but is referred to by another package 错误
+	今天在ubuntu进行ssh安装的时候，出现如下错误。
+
+	 +15182414957 (7196)
+
+	Reading package lists... Done
+
+	Building dependency tree... Done
+
+	Package ssh is not available, but is referred to by another package.
+
+	This may mean that the package is missing, has been obsoleted, or
+
+	is only available from another source
+
+	 
+
+	这个问题的原因是ubuntu的/etc/apt/source.list中的源比较旧了，需要更新一下，更新方法：
+
+	$ sudo apt-get -y update
+
+	更新完毕之后，在使用apt-get就没有问题了。
+
+	[root@CT211 ~]# netstat -lnpt
+	Active Internet connections (only servers)
+	Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name
+	tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      249/sshd
+	tcp        0      0 127.0.0.1:25            0.0.0.0:*               LISTEN      154/sendmail: accep
+	tcp6       0      0 :::22                   :::*                    LISTEN      249/sshd
+	tcp6       0      0 :::80                   :::*                    LISTEN      113/httpd
+	[root@CT211 ~]# firewall-cmd --zone=public --list-ports
+	433/tcp 6662/tcp 10086/tcp 11180/tcp
+
+	https://www.cnblogs.com/chenlove/p/10186934.html
+
+	firewall-cmd --zone=public --add-port=6662/tcp --permanent
+
+	firewall-cmd --zone=public --add-port=6662/tcp --permanent
+
+	firewall-cmd --zone=public --add-port=11180/tcp --permanent
+
+	firewall-cmd --zone=public --add-port=10086/tcp --permanent
+
+	firewall-cmd --zone=public --add-port=433/tcp --permanent
+
+	firewall-cmd --reload
+
+
+
+	详解宝塔Linux面板FTP无法连接的解决办法
+
+	https://www.jb51.net/article/189190.htm
+
+
+
+
+
+	Centos7下GOGs安装以及简介
+
+	https://www.jianshu.com/p/5686a2d768f8
+
+
+
+
+
+	从Docker安装
+
+	https://docs.gitea.io/zh-cn/linux-service/
+
+
+
+
+
+	使用gitea搭建Git服务
+
+	https://blog.csdn.net/qq_31708763/article/details/107006443?utm_medium=distribute.pc_aggpage_search_result.none-task-blog-2~all~first_rank_v2~rank_v25-1-107006443.nonecase&utm_term=gitea%E4%B8%8Egogs%E5%AF%B9%E6%AF%94
+
+
+
+
+
+	使用 SSH 连接到 GitHub（gitea）
+
+	https://www.jianshu.com/p/1237bd19de46
+
+	https://www.cnblogs.com/skymyyang/p/13579579.html
+
+
+
+
+
+	gitea宝塔插件 GiteaForBt 宝塔git社区服务器插件比gitlab更轻量的gitea插件
+
+
+
+
+
+	状态:	明文 FTP 不安全。请切换到 FTP over TLS。
+	命令:	USER shen
+	响应:	331 Please specify the password.
+	命令:	PASS *******
+	响应:	530 Login incorrect.
+	错误:	严重错误: 无法连接到服务器
+
+	#=================================================================================================
+	安装
+	Centos安装脚本
+	yum install -y wget && wget -O install.sh http://download.bt.cn/install/install_6.0.sh && sh install.sh
+
+	Ubuntu/Deepin安装脚本
+	wget -O install.sh http://download.bt.cn/install/install-ubuntu_6.0.sh && sudo bash install.sh
+
+	Debian安装脚本
+	wget -O install.sh http://download.bt.cn/install/install-ubuntu_6.0.sh && bash install.sh
+
+	Fedora安装脚本
+	wget -O install.sh http://download.bt.cn/install/install_6.0.sh && bash install.sh
+
+	卸载
+	1.下载宝塔卸载文件
+	wget http://download.bt.cn/install/bt-uninstall.sh
+	2.运行此文件根据提示卸载
+	sh bt-uninstall.sh
+
+
+	#=================================================================================================
+	ubuntu@ip-172-31-44-97:/etc$ sudo systemctl start mysql.service
+	ubuntu@ip-172-31-44-97:/etc$ sudo /etc/init.d/mysqld start
+
+	ubuntu@ip-172-31-44-97:/etc$ sudo mysql -uroot -h 127.0.0.1 -p
+	Enter password:
+	ERROR 2003 (HY000): Can't connect to MySQL server on '127.0.0.1' (111)
+	ubuntu@ip-172-31-44-97:/etc$、
+
+	sudo service mysql  restart  
+	sudo service mysqld restart  
+	mysql -uroot -h 127.0.0.1 -p
+	mysql -u root
+	#=================================================================================================
+	ubuntu@ip-172-31-44-97:/etc$ sudo cat my.cnf
+	[client]
+	#default-character-set = utf8
+	#password       = your_password
+	port            = 3306
+	#socket         = /tmp/mysql.sock
+	socket          = /tmp/php-cgi-70.sock
+	[mysqld]
+	#default-character-set = utf8
+	skip-grant-tables
+	port            = 3306
+	#socket         = /tmp/mysql.sock
+	socket          = /tmp/php-cgi-70.sock
+	datadir = /www/server/data
+	default_storage_engine = InnoDB
+
+
+	php-cgi-70.sock 
+
+	#=================================================================================================
+	ubuntu@ip-172-31-44-97:/tmp$ sudo find / -name php.ini
+	/var/www/html/chayard.club/php.ini
+	/www/server/php/70/etc/php.ini
+	/etc/php/7.2/fpm/php.ini
+	/etc/php/7.2/cli/php.ini
+
+	mysqli_real_connect(): (HY000/2002): No such file or directory
+	change /www/server/php/70/etc/厨房	php.ini
+	pdo_mysql.default_socket=/tmp/php-cgi-70.sock
+	mysqli.default_socket =/tmp/php-cgi-70.sock
+
+	mysqli.default_port = 3306
+
+
+	#=================================================================================================
+	sudo find / -name install.sh
+	sudo find / -name port.pl
+	sudo find / -name mysql.sock
+
+	sudo find / -name config.inc.php
+
+
+	sudo chmod -R u+rw server
+	sudo chmod -R a+rw server
+
+
+
+	Ubuntu彻底删除PHP7.0
+	一、删除php的相关包及配置
+
+	sudo apt-get autoremove php7*
+	二、删除关联
+
+	sudo find /etc -name "*php*" |xargs  rm -rf 
+	三、清除dept列表
+
+	sudo apt purge `dpkg -l | grep php| awk '{print $2}' |tr "\n" " "`
+	四、检查是否卸载干净（无返回就是卸载完成）
+
+	 dpkg -l | grep php7.0
+
+
+
+	#=================================================================================================
+
+	mysql> show databases;
+	+--------------------+
+	| Database           |
+	+--------------------+
+	| information_schema |
+	| mysql              |
+	| opencart           |
+	| performance_schema |
+	| sys                |
+	+--------------------+
+	5 rows in set (0.00 sec)
+
+	mysql>
+
+
+	sudo mysql -utesta123 -pAsb@shen
+
+	mysql -u root -p   
+
+	sudo mysql -u testa123 -p
+	 
+
+	ubuntu@ip-172-31-44-97:~$ sudo mysql -u testa123 -p
+	Enter password:
+	ERROR 2002 (HY000): Can't connect to local MySQL server through socket '/tmp/mysql.sock' (111)
+	ubuntu@ip-172-31-44-97:~$
+
+
+	sudo service mysql  restart
+	sudo service mysqld restart
+	sudo mysql -uroot -h 127.0.0.1 -p
+
+
+
+
+
+	https://blog.csdn.net/wank1259162/article/details/104875834
+
+	https://www.dazhuanlan.com/2019/12/13/5df30b2d0f3cb/?__cf_chl_jschl_tk__=78c32927d36455acc3c6c947a6f815dac504a71b-1600260650-0-AWmDvXv-JtVNvLtmMzk_nG2RVwEYiE1ETSMseZ84uTVqdrJARTXw93-sjP9fhYSI3jWaHn5J7oh5TcpjWSLP7UM20GTanmKhT2AQ2xPyJoeFO_7xzvmT9scJ6les4hDGe7Dl7asu-iKQgvJIz6eU4jcRBer8Hd1BdAeIV3EVTiTf5R68hjmCa5wj7CUeI2SL0HbULiY31vcYYCAfYbl2HuggawHi9uRGOzimfUWvLRmuESnbFb4FnCrmebRCb3jlOTeHPH9iQhyYaV3GDDVcyVs_go89cFd48yCNkV0ra1sG2U1pT92e5WJ6YRn_aB6KkA
+
+
+
+
+	If the IP do not work, you need to go to NoVNC Console below and set the IP as Static first then restart VPS. If no IP Address shown on this page, try check welcome email we first sent you here. 
+	Hostname: CT211
+	Password: 1rfMv4U2w2 
+	 (Password is case sensitive, do not mistake I with l with 1 or O with 0) 
+	Main Server Name: leonard 
+	 Primary Nameserver: ns.wahju.com 
+	 Secondary Nameserver: ns2.wahju.com 
+	OS :  centos-7-x86_64-minimal.tar.gz 
+	IPs :  63.223.86.78 
+	Status :  mounted 
+	Name :  CT211.rentvps.com 
+	Uptime :  0 seconds 
+
+
+
+	speedtest-cli --share
+
+	https://github.com/v2fly/fhs-install-v2ray
+
+
+	v2ray infolink
+
+
+	wget -N --no-check-certificate "https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh"
+	chmod +x tcp.sh
+	./tcp.sh
+
+
+	一键V2Ray（v2）搭建详细图文教程Linux系统
+	https://www.zhuguodong.com/?id=513
+	v2ray
+	v2ray info 查看 V2Ray 配置信息
+	v2ray config 修改 V2Ray 配置
+	v2ray link 生成 V2Ray 配置文件链接
+	v2ray infolink 生成 V2Ray 配置信息链接
+	v2ray qr 生成 V2Ray 配置二维码链接
+	v2ray status 查看 V2Ray 运行状态
+	v2ray start 启动 V2Ray
+	v2ray stop 停止 V2Ray
+	v2ray restart 重启 V2Ray
+	v2ray log 查看 V2Ray 运行日志
+	v2ray update 更新 V2Ray
+	v2ray update.sh 更新 V2Ray 管理脚本
+	v2ray uninstall 卸载 V2Ray
+
+	地址 (Address) = 195.123.212.102
+
+	 端口 (Port) = 64813
+
+	 用户ID (User ID / UUID) = 8f95ad71-886a-416b-974d-a61b261221d1
+
+	 额外ID (Alter Id) = 0
+
+	 传输协议 (Network) = tcp
+
+	 伪装类型 (header type) = none
+
+
+	Linux网络优化加速一键脚本BBR、BBR魔改版本加速、BBR plus、锐速加速
+	https://www.zhuguodong.com/?id=497
+
+	./tcp.sh
+
+
+	https://porkbun.com/account
+	zhangheibao
+	asb12435
+
+	简单搭建ZeroTier网络环境
+
+	uffee_wu@126.com
+	my-token-1556
+	Internal IDc56cb7c3-d030-4370-9b4f-0f7f37b596c3
+
+	https://www.jianshu.com/p/74ff644a92ee
+
+	openwrt的路由器重置root密码
+	https://www.cnblogs.com/hhh/p/5700244.html?utm_source=itdadao&utm_medium=referral
+	https://www.cnblogs.com/hhh/p/5700244.html?utm_source=itdadao&utm_medium=referral
+	https://www.cnblogs.com/M2shad0w/p/3537251.html
+	https://teaker.wordpress.com/2006/04/02/openwrt-root-%E5%AF%86%E7%A0%81%E5%BF%98%E8%AE%B0%E8%A7%A3%E5%86%B3%E5%8A%9E%E6%B3%95/
+	https://blog.csdn.net/haifengid/article/details/51780934
+	https://bbs.nas66.com/forum.php?mod=viewthread&tid=9852
+
+	Gushiwsy@1234
+
+
+	LinkToken Pocket
+
+	Google Play官网：https://play.google.com/store
+
+	1、可以直接搜索应用名并下载的，但需要爬Q
+
+	http://apkleecher.com/
+	http://apk-dl.com/
+	https://apkpure.com/
+	2、需要输入Google Play链接或者包名
+
+	http://www.apksmart.com/
+	https://tingyuan.me/apkdownload/
+	https://androidappsapk.co/apkdownloader/
+
+
+	https://github.com/kangvcar/GeekMovie
+
+	systemctl enable v2ray
+	systemctl start v2ray
+
+	systemctl disable v2ray.service --now
+
+	[root@CT211 ~]# v2ray status
+	V2Ray 4.28.2 (V2Fly, a community-driven edition of V2Ray.) Custom (go1.15.2 linux/amd64)
+	A unified platform for anti-censorship.
+	2020/09/24 07:50:46 Using config from STDIN
+	==============================================================================================================================
+	云主机使用V2RAY的安装与使用心得
+	2020-07-19 09:02 DDNS官网
+
+	https://github.com/Jrohy/multi-v2ray
+
+	restarting v2ray...
+	v2ray restart success !
+
+	multi-v2ray install success!
+	[root@CT211 ~]# v2ray info
+	1.
+	Group: A
+	IP: 63.223.86.78
+	Port: 11180
+	TLS: 关闭
+	UUID: 0ac36864-feac-11ea-914d-311cc8c8a573
+	Alter ID: 16
+	Network: kcp wireguard
+
+	vmess://eyJ2IjogIjIiLCAicHMiOiAiIiwgImFkZCI6ICI2My4yMjMuODYuNzgiLCAicG9ydCI6IDExMTgwLCAiYWlkIjogMTYsICJ0eXBlIjogIndpcmVndWFyZCIsICJuZXQiOiAia2NwIiwgInBhdGgiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogIjBhYzM2ODY0LWZlYWMtMTFlYS05MTRkLTMxMWNjOGM4YTU3MyIsICJ0bHMiOiAibm9uZSJ9
+
+	Tip: 同一Group的节点传输方式,端口配置,TLS等设置相同
+	[root@CT211 ~]#
+
+
+	Tip: 同一Group的节点传输方式,端口配置,TLS等设置相同
+	please input 'v2ray' command to manage v2ray
+	firewall-cmd --zone=public --add-port=11180/tcp --permanent
+	firewall-cmd --zone=public --add-port=11180/kcp --permanent
+
+	Linux-NetSpeed
+	wget -N --no-check-certificate "https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh"
+	chmod +x tcp.sh
+	./tcp.sh
+	==============================================================================================================================
+
+
+	1、查询是否安装了软件
+
+	rpm -qa | grep -i 软件名
+
+	rpm -qa | grep php
+
+	2、删除已安装的软件包
+
+	根据第一步显示的软件包名，一个个删除
+
+	sudo rpm -e  -- 包名 # 普通删除模式
+
+	sudo rpm -e --nodeps 包名 #强力删
+
+
+
+	sudo docker run -d --rm --name v2ray -p 443:443 -p 80:80 -v $HOME/.caddy:/root/.caddy  pengchujin/v2ray_ws:0.10 xstarlink.tk V2RAY_WS 40f9f054-7af5-408f-8320-4fc8898ccbf4 && sleep 3s && sudo docker logs v2ray
+
+
+	--------------------------------------------
+	https://www.xiaowenweb.com/fl/995/2/
+	玩客云 刷OMV
+
+	玩客云内置 eMMC 存储刷入 armbian
+	https://zhuanlan.zhihu.com/p/144850658
+
+	https://www.xiaowenweb.com/fl/995/
+
+	万事俱备，开始安装宝塔，由于是32位系统，官方版本不支持，安装下列魔改版
+	wget -O install.sh http://api.yunwk.top/bt/install-ubuntu_6.0.sh && sudo bash install.sh
+
+	--------------------------------------------
+	OMV安装：系统安装设置及一些功能的开启
+	https://post.smzdm.com/p/av7z2564/
+	--------------------------------------------
+	https://zhuanlan.zhihu.com/p/138254689
+	OpenMediaVault：你的开源 NAS 系统
+	一些常用的 docker 服务：
+	MySQL：
+	NextCloud：个人存储云相当于 dropbox
+	Gogs：轻量级 Git 服务，提供类似 GitLab 的功能
+	Piwigo：家里的照片，
+	外网穿透Frp 推荐直接搭建在 OMV 的服务器上
+
+	--------------------------------------------
+	利用Emby和KODI组建家庭NAS多媒体中心
+	https://post.smzdm.com/p/736777/
+	https://www.iplaysoft.com/kodi.html
+	--------------------------------------------
+	Transmission搭建BT下载服务器
+	OpenMediaVault系统NAS单硬盘迅雷下载机安装(一)软硬件选择_taxig...
+
+	利用免费frp内网穿透工具远程挂载玩客云samba服务到VPS服务器扩充存储空间
+	--------------------------------------------
+
+	https://www.jianshu.com/p/64eb37724d89
+	玩客云刷Armbian后安装Seafile做家庭云盘
+
+
+	我家云 保姆级教程：完美OMV固件推荐+硬改不掉盘实
+	https://post.smzdm.com/p/az50epz5/
+
+
+
+	极路由修改为openwrt源并安装transmission挂pt - strip..._CSDN博客
+	在小米路由器mini上安装Transmission挂BT/PT
+	小米路由器mini安装frp客户端 - BoomMan - CSDN博客
+	安装transmission实现下载功能
+
+
+
+	https://bbs.nas66.com/forum.php?mod=viewthread&tid=9631&extra=page%3D1
+	aria2+AriaNg 打造自己的离线下载/云播平台
+	samba服务，实现Windows与Linux的文件共享
+	玩客云armbian安装aria2+ariaNG过程记录
+
+	=========================================================================================
+	N1刷机避坑指南，外挂CoreELEC+小钢炮NAS+外挂Armbian（OMV）
+	omv完全不会用啊！怎么配置离线下载，和kodi家庭多媒体？
+	原贴：http://www.right.com.cn/forum/thread-342164-1-1.html
+	除了通常NAS所具备的文件同步、备份、共享、快照等功能，它还能一键安装：
+	aria2
+	transmisson
+	nginx（lnmp环境，包含控制面板）
+	mysql
+	dnsmasq
+	minidlna
+	shairport
+	CUPS(network printer server 网络打印)
+	remotedesktop（远程桌面，自动安装xfce4和rdp）
+	openvirtual**
+	tftp
+	letsencrypt
+	等等等等，可以说兼具NAS和服务器管理
+	仅仅如此吗？当然不，
+	它还能一键安装Docker ce和Teamviewer
+	=========================================================================================
+
+	===========================================================================
+	安装windows和linux双系统，最好是先安装windows系统，我是先安装了win10系统（安装在固态中），然后又安装了centos7系统（安装在机械硬盘中），是在双盘中安装了双系统，这样的话，我们只能使用centos7系统来引导win10系统（尝试使用win10引导centos7未成功），步骤如下：
+
+	1、打开终端，安装ntfs-3g安装包
+
+	sudo yum install ntfs-3g
+
+	注意：如果安装提示找不到nft-3g安装包，需要先添加epel安装源。命令如下：
+
+		sudo yum install epel-release
+
+	安装完毕，然后在再进行ntfs-3g进行安装，则可安装成功。
+
+	3、执行如下命令：
+
+	   grub2-mkconfig -o /boot/grub2/grub.cfg
+
+	双系统引导
+	2. 修改默认启动系统为win10：
+
+	在终端输入：
+
+	# grub2-set-default 'Windows 10'  回车
+
+	验证默认启动项：
+	# grub2-editenv list
+	输出：
+	saved_entry=Windows 10
+
+	此时设置为win10为默认启动系统
+
+	===========================================================================
+
+	CentOS 6.2下安装tcpreplay工具的时候，先安装libpcap-1.3.0，configure libpcap时出错。
+
+	#./configure
+
+	提示没有GCC编译器环境）
+
+	configure: error: no acceptable C compiler found in $PATH
+
+	因为是centos linux，默认可以采用yum方式安装，则采用如下命令安装gcc编译器即可：
+
+	# yum -y install gcc
+
+	前提是linux可以在线更新。
+
+
+	===========================================================================
+	挂载NTFS
+
+	如果想要自行通过源码编译安装，系统需要安装基本的编译工具（gcc compiler, libc-dev libraries
+
+	(1)源码（Stable Source Release 2015.3.14）下载：
+
+	wget https://tuxera.com/opensource/ntfs-3g_ntfsprogs-2015.3.14.tgz
+	1
+	(2)解压并编译安装：
+
+	tar -xzf ntfs-3g_ntfsprogs-2015.3.14.tgz
+	cd ntfs-3g_ntfsprogs-2015.3.14
+	./configure
+	make
+	make install   #非root 用户可使用 sudo make install 安装
+	1
+	2
+	3
+	4
+	5
+	(3)使用方法：
+
+	某一次的挂载：mount -t ntfs-3g /dev/DEVICE /mnt
+	（-t 指定挂载格式，DEVICE名称可以通过fdisk -l 去查找）
+	1
+	2
+	开机自动挂载：
+	将 /dev/DEVICE /mnt ntfs-3g defaults 0 0 写入到 /etc/fstab 文件中
+	或者 echo "/dev/sda1 /mnt/windows ntfs-3g defaults 0 0 " >> /etc/fstab (注意使用 '>> ’ 追加重定向，使用 ‘>’ 会将/etc/fstab文件覆盖，当然，修改/etc/fstab 文件需要root 权限)
+
+	使用rpm包安装：
+	因使用的CentOS7(基于RHEL7），可到 download.fedora.redhat.com/pub/fedora/epel/7/x86_64/n/ntfs-3g-2015.3.14-2.el7.x86_64.rpm 下载rpm文件
+	rpm -ivh ntfs-3g-2015.3.14-2.el7.x86_64.rpm
+	使用方法同上不再赘述
+
+
+
+	开机自动挂载：
+	将 /dev/DEVICE /mnt ntfs-3g defaults 0 0 写入到 /etc/fstab 文件中
+	或者 echo "/dev/sda1 /mnt/windows ntfs-3g defaults 0 0 " >> /etc/fstab (注意使用 '>> ’ 追加重定向，使用 ‘>’ 会将/etc/fstab文件覆盖，当然，修改/etc/fstab 文件需要root 权限)
+
+	------------------------------------
+
+	mount -t ntfs-3g /dev/sdb2 /mnt
+	mount -t ntfs-3g /dev/sdb2 /mnt/d
+	mount -t ntfs-3g /dev/sdb3 /mnt/e
+	grub2-set-default 'CentOS Linux (3.10.0-1127.el7.x86_64) 7 (Core)'
+	grub2-editenv list
+
+	------------------------------------
+	使用此方法
+
+	echo "/dev/sdb2 /mnt/d ntfs-3g defaults 0 0 " >> /etc/fstab
+	echo "/dev/sdb3 /mnt/e ntfs-3g defaults 0 0 " >> /etc/fstab
+
+
+	===========================================================================
+	centos7安装samba（最全教程）
+
+	https://blog.csdn.net/liuyunshengsir/article/details/89518042
+
+	sudo systemctl start firewalld
+	sudo systemctl enable firewalld
+	sudo systemctl status firewalld
+
+	firewall-cmd –-zone=public --add-port=445/tcp --permanent
+	firewall-cmd –-zone=public --add-port=445/tcp --permanent
+
+	\\192.168.100.112
+	https://blog.csdn.net/wh8_2011/article/details/78866644
+
+
+	3.重启service smb restart
+
+	4.如果windows下登录samba服务器后无法访问linux下共享目录，提示没有权限。
+
+	则检查
+
+	 
+
+	a、确保linux下防火墙关闭或者是开放共享目录权限
+
+	 
+
+	b、确保samba服务器配置文件smb.conf设置没有问题，可网上查阅资料看配置办法  
+
+	c、确保setlinux关闭，可以用setenforce 0命令执行。 默认的，SELinux禁止网络上对Samba服务器上的共享目录进行写操作，即使你在smb.conf中允许了这项操作。       /usr/bin/setenforce 修改SELinux的实时运行模式  
+
+	setenforce 1 设置SELinux 成为enforcing模式
+
+	setenforce 0 设置SELinux 成为permissive模式  
+
+	如果要彻底禁用SELinux 需要在/etc/sysconfig/selinux中设置参数selinux=0 ，或者在/etc/grub.conf中添加这个参数
+
+	  /usr/bin/setstatus -v  
+	centos7 samba搭建NAS完整版
+	https://blog.csdn.net/kim5659/article/details/104273095
+
+
+
+	 老友记 1-10季
+
+
+	https://www.aixiaoju.com/read-3688?mobile=no
+
+
+	https://www.aixiaoju.com/thread-1
+
+
+	http://www.tv3w.com/index.php?s=vod-search
+
+
+
+	xstarlink.com	 Alibaba Cloud Computing (Beijing) Co., Ltd.	43971
+	starlinkx.com	Alibaba Cloud Computing (Beijing) Co., Ltd.	
+	xstarlink.cn	no	
+	starlinkx.cn		
+
+
+	https://blog.csdn.net/jehuyang/article/details/105194157
+
+	http://interactive.cponline.cnipa.gov.cn/app/03_jh/login/register-qiye.jsp
+
+
+
+	./aria2.sh
+
+		Aria2 简单配置信息：
+
+		 地址   : 211.140.94.26
+		 端口   : 6800
+		 密码   : 15cf4de0fdb593414481
+		 目录   : /usr/local/caddy/www/aria2/Download
+
+		[信息] Aria2 启动成功 !
+		[root@localhost home]#
