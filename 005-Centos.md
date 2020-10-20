@@ -258,4 +258,6 @@ https://www.jianshu.com/p/fd16236057df
 
    [root@ticketb ~]# du -h --max-depth=1  /home
 
+   Linux 系统（Centos版本）磁盘空间占满的解决办法。
+   https://www.cnblogs.com/byx1024/p/12243763.html
  
