@@ -1,6 +1,8 @@
 ![](https://ss1.bdstatic.com/70cFuXSh_Q1YnxGkpoWK1HF6hhy/it/u=1198623237,413278424&fm=26&gp=0.jpg)
 
 
+
+
 # v2ray惨痛教训分析
 
 https://www.jianshu.com/p/ec5ec647bc27
@@ -247,3 +249,13 @@ https://blog.csdn.net/qq_36119192/article/details/84254622?utm_medium=distribute
 #  使用Aircrack-ng进行wifi渗透
 
 https://www.jianshu.com/p/fd16236057df
+
+
+#清理 centos 
+   CentOS删除文件后没有释放空间
+   https://blog.csdn.net/TiaoZhanJi_Xian/article/details/52776140
+   [root@ticketb ~]# df -h
+
+   [root@ticketb ~]# du -h --max-depth=1  /home
+
+ 
