@@ -16,6 +16,93 @@ https://nyaa.si/
 
 abc: http://abcnews.go.com/Video/playerIndex
 
+	如何优雅的白嫖 IBM Cloud #1 - 自动部署最新 VLESS 国际互联
+	https://p3terx.com/archives/how-to-use-ibm-cloud-gracefully-for-free.html
+
+
+	继IBM-YES后又一白嫖项目-Heroku搭建 V2+CF
+	https://www.dakaliu.com/3075.html
+
+	Heroku+Cloudflare+V2搭建详细图文教程
+	https://www.shopee6.com/web/web-tutorial/heroku-cloudflare-v2.html
+
+	Heroku 免费容器服务申请，搭建 V2+CF 方法教程
+	https://www.cnblogs.com/HGNET/p/13510302.html
+
+	IBM免费VPS申请和V2ray安装
+	http://www.xwcuc.com/archives/3805
+
+	https://cloud.ibm.com/login?redirect=%2Fresources
+	==================================================
+	IBM_CF_USERNAME: ${{ secrets.IBM_CF_USERNAME }}
+	IBM_CF_PASSWORD: ${{ secrets.IBM_CF_PASSWORD }}
+	IBM_CF_ORG_NAME: ${{ secrets.IBM_CF_ORG_NAME }}
+	IBM_CF_SPACE_NAME: ${{ secrets.IBM_CF_SPACE_NAME }}
+	IBM_CF_APP_NAME: ${{ secrets.IBM_CF_APP_NAME }}
+	V2_UUID: ${{ secrets.V2_UUID }}
+	V2_WS_PATH_VMESS: ${{ secrets.V2_WS_PATH_VMESS }}
+	V2_WS_PATH_VLESS: ${{ secrets.V2_WS_PATH_VLESS }}
+
+	==================================================	  
+	 Cloud Foundry 应用程序
+	dapamn
+	免费
+	区域: 达拉斯
+	套餐: 轻量
+	运行时: Liberty for Java™
+	域: us-south.cf.appdomain.cloud
+	组织:  
+	空间: dev
+
+
+	 
+	dapamn.mybluemix.net
+
+	mybluemix.net
+
+	apic.mybluemix.net
+
+	us-south.cf.appdomain.cloud
+
+	apps.internal
+	==================================================
+	指定了webSocket服务的路径为：
+
+	/webSocket
+	访问：ws://localhost:8080/web/webSocket时，貌似被JFinalFilter拦截了。被拦截到了IndexController的路径"/"下。
+
+
+	==================================================
+	addEventListener(
+	  "fetch", event => {
+		let url = new URL(event.request.url);
+		url.host = "dapamn.mybluemix.net";
+		let request = new Request(url, event.request);
+		event.respondWith(
+		  fetch(request)
+		)
+	  }
+	)
+	==================================================
+
+	dadapan
+	#----------------------------------------
+	 
+	https://dapanpan.herokuapp.com/
+	#----------------------------------------
+
+	addEventListener(
+	  "fetch",event => {
+		 let url=new URL(event.request.url);
+		 url.hostname="dapanpan.herokuapp.com";
+		 let request=new Request(url,event.request);
+		 event. respondWith(
+		   fetch(request)
+		 )
+	  }
+	)
+	==================================================
+
 cbs: http://www.cbsnews.com/video/
 
 fox: http://www.foxnews.com/video/index.html
