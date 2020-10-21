@@ -27,6 +27,41 @@ BGPlayer in 1hour 绝赞速成班
 https://ccav.me/bgplayer-in-1hour.html
 
 
+---------------------------------------------
+继IBM-YES后又一白嫖项目-Heroku搭建 V2+CF
+https://www.dakaliu.com/3075.html
+
+
+小刀娱乐网2020版模板
+http://www.yunziyuan.com.cn/22238.html
+
+云豹直播源码v8.2
+http://www.yunziyuan.com.cn/22239.html
+
+
+可乐微商城系统仿某宝源码
+http://www.yunziyuan.com.cn/21109.html
+
+HTML匿名聊天室
+http://www.yunziyuan.com.cn/21004.html
+
+
+狂雨小说v1.2.2+两套优化模板+一套采集规则
+http://www.yunziyuan.com.cn/20983.html
+
+
+CRMEB商城系统3.24 带直播全功能插件 小程序源码
+http://www.yunziyuan.com.cn/21471.html
+
+魔众人才招聘系统 v2.1.0
+http://www.yunziyuan.com.cn/21307.html
+
+
+PHP精仿百度网盘文件分享dzzoffice网盘系统源码
+http://www.yunziyuan.com.cn/21232.html
+
+美女写真手机壁纸采集源码
+http://www.yunziyuan.com.cn/21230.html
 
 	CCTV-1蓝光【百度一下：三岁半资源网】,http://111.13.111.242/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226226/1.m3u8
 	CCTV-1蓝光【百度一下：三岁半资源网】,http://140.249.30.111/tlivecloud-cdn.ysp.cctv.cn/001/2000210103.m3u8
