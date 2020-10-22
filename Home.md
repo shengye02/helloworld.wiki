@@ -63,6 +63,131 @@ http://www.yunziyuan.com.cn/21232.html
 美女写真手机壁纸采集源码
 http://www.yunziyuan.com.cn/21230.html
 
+
+#2020/10/21
+	https://openwrt.club/146.html
+	openwrt Lci-app-frpc内网穿透
+
+	便宜高性价比和白嫖 VPS 推荐
+	P3TERX •  2020-07-17  • 2 评论  • 9851 阅读
+	https://p3terx.com/archives/cheap-and-costeffective-vps-recommended.html
+
+	IBM 免费VPS 申请 和创建教程
+	https://www.138vps.com/freevps/2201.html
+
+	2020 11 篇 -
+	09-26如何优雅的白嫖 IBM Cloud #2 - 账号被封的原因及解决方案 
+	09-10如何优雅的白嫖 IBM Cloud #1 - 自动部署最新 VLESS 国际互联网加速服务 
+	07-17便宜高性价比和白嫖 VPS 推荐 
+	06-30Telegram Bot 控制 Aria2 下载并自动上传到 Google Drive、OneDrive 
+	06-17Scoop - 最好用的 Windows 包管理器 
+	04-02GitHub Actions 手动触发方式进化史 
+	03-02OpenMediaVault 使用中遇到的问题和解决方案 #2 - samba 无法多用户访问 
+	03-02OpenMediaVault 使用中遇到的问题和解决方案 #1 - permission denied 
+	02-23Rclone 进阶使用教程 - 自建私有 API 挂载 OneDrive 
+	02-05Watchtower - 自动更新 Docker 镜像与容器 
+	01-20Aria2 Pro - 更好用的 Aria2 Docker 容器镜像 
+
+	VPS能做什么
+	https://chengpengzhao.com/2020-08-03-vps-neng-yong-lai-zuo-shi-me/
+
+	折腾下闲置的VPS，部署Bitwarden_rs和sharelist
+	https://chengpengzhao.com/2020-02-08-bitwarden-mi-ma-guan-li-ji-sharelist-da-jian/
+
+
+	如何优雅的白嫖 IBM Cloud #1 - 自动部署最新 VLESS 国际互联网加速服务
+	https://p3terx.com/archives/how-to-use-ibm-cloud-gracefully-for-free.html
+
+
+	请问各位大佬没有营业执照用什么收款码，有什么好用的第三方收款接入推荐，网站收款用的
+	https://jike.info/topic/2047/%E8%AF%B7%E9%97%AE%E5%90%84%E4%BD%8D%E5%A4%A7%E4%BD%AC%E6%B2%A1%E6%9C%89%E8%90%A5%E4%B8%9A%E6%89%A7%E7%85%A7%E7%94%A8%E4%BB%80%E4%B9%88%E6%94%B6%E6%AC%BE%E7%A0%81-%E6%9C%89%E4%BB%80%E4%B9%88%E5%A5%BD%E7%94%A8%E7%9A%84%E7%AC%AC%E4%B8%89%E6%96%B9%E6%94%B6%E6%AC%BE%E6%8E%A5%E5%85%A5%E6%8E%A8%E8%8D%90-%E7%BD%91%E7%AB%99%E6%94%B6%E6%AC%BE%E7%94%A8%E7%9A%84
+
+
+	支付宝 当面付 挺好的。我记得jio易版块有人发过帖子。
+
+	自己开也简单。https://51.ruyo.net/12354.html
+
+	ixiaotian 🍌🍌 2020年7月6日 上午9:18
+	码支付呀
+
+	一个非常简洁的电子书资源网站，大部分为epub，剩下的大多为mobi、azw3和PDF，资源极其丰富。
+
+	输入验证码后直接下载，速度也非常快，我这里(755)电信未扶墙可以达到3-4M/s，扶墙可以达到10M/s 。
+
+	地址 ：https://ebook.ipfs-lab.com/
+
+
+	kangvcar 🍌🍌 2020年8月29日 下午8:20
+	国内一位开发者在 GitHub 上开源了个集众多数据源于一身的爬虫工具箱：InfoSpider。
+
+	其主要目的，在于帮助用户安全快捷的拿回自己的数据，并提供数据分析功能，基于用户数据生成图表文件，让用户能更直观、深入了解自己的信息。
+
+	目前该工具箱支持了包括 GitHub 、知乎、B 站、以及各大知名邮箱与社交网站的用户数据爬取。
+
+	Documentation：https://infospider.vercel.app
+
+	GitHub：https://github.com/kangvcar/InfoSpider
+
+	Video Demo：https://www.bilibili.com/video/BV14f4y1R7oF/
+
+
+	我一点都不怕。因为我有这个→http://mt.indabai.com/
+
+
+	免费代开当面付|费率0.38%
+	Ppowerup 🍌🍌 2020年8月10日 下午7:48
+	免费代开当面付，费率0.38%，需要的站内直接私信我你的支付宝账号（手机号或邮箱）
+
+	数量有限，先到先得
+
+	Go 学习之路：Go 开发者博客、Go 微信公众号、Go 学习资料（文档、书籍、视频）
+	https://github.com/talkgo/read
+
+
+	https://ebook.cx/
+
+
+
+	WordPress音乐歌单插件[网易云音乐]
+	http://www.yunziyuan.com.cn/15571.html
+
+	简洁搜索清晰个人导航
+	http://www.yunziyuan.com.cn/22242.html
+
+	酱茄WordPress小程序开源版源码v1.1.8
+	http://www.yunziyuan.com.cn/22113.html
+
+	游戏网站源码_远征游戏网站源码 discuz内核
+	http://www.yunziyuan.com.cn/22127.html
+
+	万能门店小程序全开源独立版V5.2.0一键七个前端附后端的替换补丁
+	http://www.yunziyuan.com.cn/21523.html
+
+	V免签对接士兵支付通用插件
+	http://www.yunziyuan.com.cn/17052.html
+
+	女神模特网站源码_套图下载 GBK+UTF Discuz模板
+	http://www.yunziyuan.com.cn/16279.html
+
+	ASP.NET物联网后台管理系统源码，PDAC物联网实例源码
+	http://www.yunziyuan.com.cn/16132.html
+
+
+	Bwoywan
+	https://blog.thris.me/
+
+        https://p3terx.com/archives/cheap-and-costeffective-vps-recommended.html 
+
+	IDC	最低价格	支付方式	备注
+	Vultr	$2.5/月	支付宝、微信、PayPal、Bitcoin	注册送 100 美元，有效期30天
+	wikihost	¥70/年	支付宝、微信、Bitcoin	洛杉矶 CN2 、 IPLC 流量转发
+	VirMach	$1.25/月	支付宝、PayPal、信用卡、Bitcoin	低价屠夫
+	Bandwagon	$19.9/年	支付宝、微信、PayPal、信用卡	香港 洛杉矶 CN2
+	DigitalOcean	$5/月	PayPal、信用卡	注册送 100 美元，有效期60天
+	OneVPS	$2.5/月	支付宝、PayPal、信用卡	无限流量 5折优惠码VPSWELCOME
+	CloudCone	$1.75/月	支付宝、PayPal、信用卡	按时计费，随时退款
+	BuyVM	$2/月	PayPal、信用卡	低价、无限流量、大容量
+
 	CCTV-1蓝光【百度一下：三岁半资源网】,http://111.13.111.242/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226226/1.m3u8
 	CCTV-1蓝光【百度一下：三岁半资源网】,http://140.249.30.111/tlivecloud-cdn.ysp.cctv.cn/001/2000210103.m3u8
 	CCTV-2蓝光【百度一下：三岁半资源网】,http://111.13.111.242/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226230/1.m3u8
@@ -1382,115 +1507,3 @@ http://www.yunziyuan.com.cn/21230.html
 	作业帮 Ⅰ 高中二年级,http://pull-flv-l6-act.pstatp.com/activity/stream-394344622782414935_sd.flv
 	作业帮 Ⅰ 高中三年级,http://pull-flv-l6-act.pstatp.com/activity/stream-394344630637035607_sd.flv
 
-
-#2020/10/21
-	https://openwrt.club/146.html
-	openwrt Lci-app-frpc内网穿透
-
-	便宜高性价比和白嫖 VPS 推荐
-	P3TERX •  2020-07-17  • 2 评论  • 9851 阅读
-	https://p3terx.com/archives/cheap-and-costeffective-vps-recommended.html
-
-	IBM 免费VPS 申请 和创建教程
-	https://www.138vps.com/freevps/2201.html
-
-	2020 11 篇 -
-	09-26如何优雅的白嫖 IBM Cloud #2 - 账号被封的原因及解决方案 
-	09-10如何优雅的白嫖 IBM Cloud #1 - 自动部署最新 VLESS 国际互联网加速服务 
-	07-17便宜高性价比和白嫖 VPS 推荐 
-	06-30Telegram Bot 控制 Aria2 下载并自动上传到 Google Drive、OneDrive 
-	06-17Scoop - 最好用的 Windows 包管理器 
-	04-02GitHub Actions 手动触发方式进化史 
-	03-02OpenMediaVault 使用中遇到的问题和解决方案 #2 - samba 无法多用户访问 
-	03-02OpenMediaVault 使用中遇到的问题和解决方案 #1 - permission denied 
-	02-23Rclone 进阶使用教程 - 自建私有 API 挂载 OneDrive 
-	02-05Watchtower - 自动更新 Docker 镜像与容器 
-	01-20Aria2 Pro - 更好用的 Aria2 Docker 容器镜像 
-
-	VPS能做什么
-	https://chengpengzhao.com/2020-08-03-vps-neng-yong-lai-zuo-shi-me/
-
-	折腾下闲置的VPS，部署Bitwarden_rs和sharelist
-	https://chengpengzhao.com/2020-02-08-bitwarden-mi-ma-guan-li-ji-sharelist-da-jian/
-
-
-	如何优雅的白嫖 IBM Cloud #1 - 自动部署最新 VLESS 国际互联网加速服务
-	https://p3terx.com/archives/how-to-use-ibm-cloud-gracefully-for-free.html
-
-
-	请问各位大佬没有营业执照用什么收款码，有什么好用的第三方收款接入推荐，网站收款用的
-	https://jike.info/topic/2047/%E8%AF%B7%E9%97%AE%E5%90%84%E4%BD%8D%E5%A4%A7%E4%BD%AC%E6%B2%A1%E6%9C%89%E8%90%A5%E4%B8%9A%E6%89%A7%E7%85%A7%E7%94%A8%E4%BB%80%E4%B9%88%E6%94%B6%E6%AC%BE%E7%A0%81-%E6%9C%89%E4%BB%80%E4%B9%88%E5%A5%BD%E7%94%A8%E7%9A%84%E7%AC%AC%E4%B8%89%E6%96%B9%E6%94%B6%E6%AC%BE%E6%8E%A5%E5%85%A5%E6%8E%A8%E8%8D%90-%E7%BD%91%E7%AB%99%E6%94%B6%E6%AC%BE%E7%94%A8%E7%9A%84
-
-
-	支付宝 当面付 挺好的。我记得jio易版块有人发过帖子。
-
-	自己开也简单。https://51.ruyo.net/12354.html
-
-	ixiaotian 🍌🍌 2020年7月6日 上午9:18
-	码支付呀
-
-	一个非常简洁的电子书资源网站，大部分为epub，剩下的大多为mobi、azw3和PDF，资源极其丰富。
-
-	输入验证码后直接下载，速度也非常快，我这里(755)电信未扶墙可以达到3-4M/s，扶墙可以达到10M/s 。
-
-	地址 ：https://ebook.ipfs-lab.com/
-
-
-	kangvcar 🍌🍌 2020年8月29日 下午8:20
-	国内一位开发者在 GitHub 上开源了个集众多数据源于一身的爬虫工具箱：InfoSpider。
-
-	其主要目的，在于帮助用户安全快捷的拿回自己的数据，并提供数据分析功能，基于用户数据生成图表文件，让用户能更直观、深入了解自己的信息。
-
-	目前该工具箱支持了包括 GitHub 、知乎、B 站、以及各大知名邮箱与社交网站的用户数据爬取。
-
-	Documentation：https://infospider.vercel.app
-
-	GitHub：https://github.com/kangvcar/InfoSpider
-
-	Video Demo：https://www.bilibili.com/video/BV14f4y1R7oF/
-
-
-	我一点都不怕。因为我有这个→http://mt.indabai.com/
-
-
-	免费代开当面付|费率0.38%
-	Ppowerup 🍌🍌 2020年8月10日 下午7:48
-	免费代开当面付，费率0.38%，需要的站内直接私信我你的支付宝账号（手机号或邮箱）
-
-	数量有限，先到先得
-
-	Go 学习之路：Go 开发者博客、Go 微信公众号、Go 学习资料（文档、书籍、视频）
-	https://github.com/talkgo/read
-
-
-	https://ebook.cx/
-
-
-
-	WordPress音乐歌单插件[网易云音乐]
-	http://www.yunziyuan.com.cn/15571.html
-
-	简洁搜索清晰个人导航
-	http://www.yunziyuan.com.cn/22242.html
-
-	酱茄WordPress小程序开源版源码v1.1.8
-	http://www.yunziyuan.com.cn/22113.html
-
-	游戏网站源码_远征游戏网站源码 discuz内核
-	http://www.yunziyuan.com.cn/22127.html
-
-	万能门店小程序全开源独立版V5.2.0一键七个前端附后端的替换补丁
-	http://www.yunziyuan.com.cn/21523.html
-
-	V免签对接士兵支付通用插件
-	http://www.yunziyuan.com.cn/17052.html
-
-	女神模特网站源码_套图下载 GBK+UTF Discuz模板
-	http://www.yunziyuan.com.cn/16279.html
-
-	ASP.NET物联网后台管理系统源码，PDAC物联网实例源码
-	http://www.yunziyuan.com.cn/16132.html
-
-
-	Bwoywan
-	https://blog.thris.me/
