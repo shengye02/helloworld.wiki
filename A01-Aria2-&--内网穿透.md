@@ -145,7 +145,7 @@
 	Open the url in browser: http://127.0.0.1:9876/
 
 	docker-compose up -d
-	docker-compose stop可以停止服务
+##  docker-compose stop可以停止服务
 
 	https://aisoa.cn/post-2914.html
 
