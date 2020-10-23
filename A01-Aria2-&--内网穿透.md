@@ -8,32 +8,31 @@
 	[信息] Aria2 启动成功 !
 	[root@localhost home]#	
 
-##	centos 一键安装 Aria2 &管理脚本
+###	centos 一键安装 Aria2 &管理脚本
 	https://blog.csdn.net/shaozuo133/article/details/79060541
 	
-##	good do
-	一个Aria2新的更好用的Web前端：AriaNg安装教程
+###	一个Aria2新的更好用的Web前端：AriaNg安装教程
 	https://www.moerats.com/amp/255/
 
-##	2分钟教程Aria2+AriaNg：搭建一个下载速度超过迅雷的下载器
+###	2分钟教程Aria2+AriaNg：搭建一个下载速度超过迅雷的下载器
 	https://haokan.baidu.com/v?pd=wisenatural&vid=10925182370876880186
 
 ###	Ubuntu18.10下搭建Aria2+Aria-Ng下载
 	https://www.jianshu.com/p/3bb3b025aa28
 
-##	使用Aria2+Aria2Ng+OneIndex+OneDrive建立不限流量/离线BT下载/在线观看网盘
+###	使用Aria2+Aria2Ng+OneIndex+OneDrive建立不限流量/离线BT下载/在线观看网盘
 	https://www.moerats.com/archives/700/
 
-##	一个Aria2新的更好用的Web前端：AriaNg安装教程
+###	一个Aria2新的更好用的Web前端：AriaNg安装教程
 	https://www.moerats.com/amp/255/
 
-##	centos 一键安装 Aria2 &管理脚本
+###	centos 一键安装 Aria2 &管理脚本
 	https://www.cnblogs.com/kjcy8/p/11572804.html
 
-##	centos 一键安装 Aria2 &管理脚本
+###	centos 一键安装 Aria2 &管理脚本
 	https://www.icode9.com/content-3-464768.html
 
-##	自建BT下载一键搭建Aria2+Aria2Ng+OneIndex
+###	自建BT下载一键搭建Aria2+Aria2Ng+OneIndex
 	爱游博客 2019年4月1日11:09:00 5 12,549 1527字阅读5分5秒
 	https://www.vipiu.net/archives/2019/04/01/1377.html
 	
@@ -120,11 +119,37 @@
 	这是你的系统精简的太干净了，wget都没有安装，所以需要安装wget。
 
 
-	# CentOS系统:
+	### CentOS系统:
 	yum install -y wget
 
-	# Debian/Ubuntu系统:
+	### Debian/Ubuntu系统:
 	apt-get install -y wget
 	升级脚本
 	升级脚本只需要运行脚本，然后选择并输入 0 回车即可，会自动检测最新版本并下载，当然重新下载脚本文件也可以，会自动覆盖原文件。
 
+
+
+	----------------------------------------------------------------------
+#   Proxyer：一款简单且带Web面板的内网穿透工具
+	https://www.moerats.com/archives/1026/
+
+	export PROXYER_PUBLIC_HOST=195.123.212.102  docker-compose up -d
+	服务器
+	http://195.123.212.102:6789/static/set_password.html
+	Asb12plus
+
+	客户端
+	./proxyer
+	/home/shen/proxyer/proxyer
+	Device: 982-145-250
+	Open the url in browser: http://127.0.0.1:9876/
+
+	docker-compose up -d
+	docker-compose stop可以停止服务
+
+	https://aisoa.cn/post-2914.html
+
+	khvysofq/proxyer
+	https://github.com/khvysofq/proxyer
+	Proxyer安装使用教程
+	https://gitee.com/guangleihe/proxyer/wikis/%E6%9C%8D%E5%8A%A1%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B
