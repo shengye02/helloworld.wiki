@@ -1,12 +1,19 @@
 # Aria2 简单配置
-	Aria2 简单配置信息：
-	地址   : 211.140.94.26
-	端口   : 6800
-	密码   : 15cf4de0fdb593414481
-	目录   : /usr/local/caddy/www/aria2/Download
+	控制命令如下
+	启动：service aria2 start
+	停止：service aria2 stop
+	重启：service aria2 restart
+	查看状态：service aria2 status
+	配置文件：/root/.aria2/aria2.conf 
 
-	[信息] Aria2 启动成功 !
-	[root@localhost home]#	
+	vi /root/.aria2/aria2.conf
+
+	Aria2 无法下载磁力链接、BT种子和速度慢的解决方案
+	https://p3terx.com/archives/solved-aria2-cant-download-magnetic-link-bt-seed-and-slow-speed.html
+
+	Telegram Bot 控制 Aria2 下载并自动上传到 Google Drive、OneDrive
+	含有一键安装Aria2 
+	https://p3terx.com/archives/aria2-telegram-bot-automatically-uploads-to-google-drive-onedrive.html
 
 ###	centos 一键安装 Aria2 &管理脚本
 	https://blog.csdn.net/shaozuo133/article/details/79060541
