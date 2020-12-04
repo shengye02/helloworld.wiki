@@ -8,7 +8,10 @@ start 2020/09/29
 # 
 莫烦PYTHON | Tensorflow教程——Tensorflow简介
 https://blog.csdn.net/kudou1994/article/details/80761035
+莫烦PYTHON | Tensorflow教程——Tensorflow简介（第一章）
 
+Numpy学习总结与梳理 ---- 参考两门课程《莫烦Python》《日月光华Python》【Numpy回顾总结】
+https://blog.csdn.net/m0_38052500/article/details/106850069
 
 https://datahub.io/machine-learning?q=credit-a.csv
 
