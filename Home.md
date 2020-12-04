@@ -5,6 +5,21 @@
 start 2020/09/29
 
 
+# 
+莫烦PYTHON | Tensorflow教程——Tensorflow简介
+https://blog.csdn.net/kudou1994/article/details/80761035
+
+
+https://datahub.io/machine-learning?q=credit-a.csv
+
+
+各领域公开数据集下载-收藏
+金融
+
+美国劳工部统计局官方发布数据
+https://www.cnblogs.com/zongfa/p/9456263.html
+
+
 https://blog.csdn.net/qq_41079177/article/details/89094126
 
 https://www.haolizi.net/examples/python_1.html
