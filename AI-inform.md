@@ -23,11 +23,9 @@ https://www.jianshu.com/p/95d46de63408
 
 
 ### 莫凡 python /tensorflow/pytorch
-
 https://mofanpy.com/tutorials/machine-learning/torch/intro-gradient-descent/
--------------------------------------
+
 
 ### Linux知识图谱
-
 https://github.com/xyjigsaw/Linux-Knowledge-Graph
 -------------------------------------
