@@ -5,6 +5,27 @@ https://tensorflow.google.cn/tutorials/load_data/images
 
 https://www.tensorflow.org/tutorials/
 
+https://qblog.org/
+连云港赣榆警方打掉新型网络犯罪团伙 涉案金额2亿元
+https://baijiahao.baidu.com/s?id=1685245779017095163&wfr=spider&for=pc
+APP排名暗藏玄机 违法App的幕后帮凶赣榆落网
+
+【双频650M】5G抗干扰免驱动迷你USB台式机千兆无线网卡电脑网络外置独立大功率wifi发射接收器黑苹果MacOS
+https://detail.tmall.com/item.htm?id=591082283040&ali_refid=a3_420434_1006:1107213421:N:uVP8rwdRbgC04NFG+0AvQdZuPwZOH2Hg:7ae21c2baf2ade2dcc4b6091e0d76a91&ali_trackid=1_7ae21c2baf2ade2dcc4b6091e0d76a91&spm=a230r.1.1957635.12&skuId=4384401402985
+
+ReLu(Rectified Linear Units)激活函数
+https://www.cnblogs.com/neopenx/p/4453161.html
+
+莫烦Python[基础教程]
+https://blog.csdn.net/weixin_43848602/article/details/89415177?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromBaidu-7.control&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromBaidu-7.control
+
+
+Python - 100天从新手到大师
+https://github.com/shengye02/Python-100-Days
+
+Deep-Learning-with-TensorFlow-book
+------------------------------------
+
 概率
 
 TensorFlow Distributions 简介
