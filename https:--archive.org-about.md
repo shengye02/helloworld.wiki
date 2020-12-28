@@ -1450,3 +1450,175 @@ bbc: http://news.bbc.co.uk/media/avdb/news/world/video/157000/bb/157665_16x9_bb.
 	Vieu4.主题PJ版无授权——————链接: https://pan.baidu.com/s/19M8ppZHlCfg4fInIMM6Qww 提取码: 2p3b
 
 	小旋风万能蜘蛛池x5.1_PJ不限授权——————链接: https://pan.baidu.com/s/1O5h42tbQO-44QI5Pu_EJ2A 提取码: c8sn
+
+
+## OpenWRT  --1228 
+
+CentOS6/CentOS7 双网卡配置bonding
+https://cloud.tencent.com/developer/article/1434596
+
+
+centos7上实现bonding
+https://www.jianshu.com/p/4581f81bd41f
+
+
+
+OPENWRT安装中文语言包
+
+大爱无疆强 2015-04-28 10:10:40  62795  收藏 4
+分类专栏： OpenWrt
+1.语言设置的位置在：System-System- System Properties- Language and Style- Language 通过下拉菜单选择。
+2.刚刷完固件只有英语可以选。
+
+3.opkg update
+
+4.下载中文语言包的方法：System-Software–Software-Actions，在Download and install package右边的文本框里输入：luci-i18n-chinese，点击OK，系统即会自动下载并安装。
+5.安装完后到语言设置的位置选择chinese，然后刷新页面即可。
+
+
+
+
+ 
+ 以下罗列一些常用的国内镜像源地址供大家使用：
+
+中国科技大学教育网官方主镜像网站：
+
+http://mirrors.ustc.edu.cn/
+
+OpenWrt源教育网高速镜像站点：
+
+http://openwrt.proxy.ustclug.org/
+
+清华大学开源软件镜像站：
+
+https://mirrors.ustc.edu.cn/
+
+替换及还原方法：
+
+以mirrors.tuna.tsinghua.edu.cn镜像站为例：
+
+sed -i 's/downloads.openwrt.org/mirrors.tuna.tsinghua.edu.cn\/lede/g' /etc/opkg/distfeeds.conf #替换
+sed -i 's/mirrors.tuna.tsinghua.edu.cn\/lede/downloads.openwrt.org/g' /etc/opkg/distfeeds.conf #还原
+
+替换为科大
+sed -i 's/downloads.openwrt.org/jsl.openwrt.bobiji.com/g' /etc/opkg/distfeeds.conf
+
+sed -i 's/downloads.openwrt.org/mirrors.ustc.edu.cn\/lede/g' /etc/opkg/distfeeds.conf #替换
+sed -i 's/mirrors.ustc.edu.cn\/lede/downloads.openwrt.org/g' /etc/opkg/distfeeds.conf #还原
+===========================================================================================
+
+
+ 
+ 
+ openwrt源速度差的解决办法【转】
+ https://blog.csdn.net/chenyefei/article/details/78055712
+ 
+ 
+ 中国电信貌似和openwrt的源连接超级烂
+更新下源或者安装个东西都要命，所以一气之下自己用JB的服务器给openwrt源做了反代
+现在好了 不纠结了
+
+把openwrt的源地址中的downloads.openwrt.org 换成云加速的地址
+
+然后试试opkg update && opkg install bash,保证比之前官方地址好了
+
+下面是在ssh上修改源地址实现加速的方法
+AWS的EC2云加速
+
+sed -i 's/downloads.openwrt.org/openwrt.legion.pt/' /etc/opkg.conf
+opkg update && opkg install bash vim ss
+复制代码
+
+腾讯云加速
+echo -e "115.159.84.227\topenwrt.05hd.com" /etc/hosts
+sed -i 's/downloads.openwrt.org/openwrt.05hd.com/' /etc/opkg.conf
+opkg update && opkg install bash vim ss
+复制代码
+
+
+使用腾讯云/腾讯云CDN加速网站
+https://zhuanlan.zhihu.com/p/120948908
+https://blog.csdn.net/chenyefei/article/details/78055712
+
+https://downloads.openwrt.org/releases/18.06.1/targets/ramips/mt7620/packages/
+
+
+
+
+加速openwrt软件源的更新速度
+使用ssh连接至路由器
+执行命令sed -i 's/downloads.openwrt.org/jsl.openwrt.bobiji.com/g' /etc/opkg.conf即可将原软件源替换为国内镜像，以达到加速效果。
+现在试试opkg update吧~
+
+
+
+[Openwrt 项目开发笔记]：USB挂载& U盘启动（三）
+
+
+
+[root@pcp023611pcs ssh]# ssh localhost
+root@localhost's password:
+Last login: Wed Sep 16 03:43:08 2020 from pcp023607pcs.cn.alcatel-lucent.com
+[root@pcp023611pcs ~]# hostname
+pcp023611pcs.cn.alcatel-lucent.com
+[root@pcp023611pcs ~]#
+
+
+
+
+
+[root@pcp023611pcs ~]# cat /etc/hosts
+127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
+::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+[root@pcp023611pcs ~]# cat /etc/sysconfig/network
+# Created by anaconda
+[root@pcp023611pcs ~]#
+
+
+
+能ping得通服务器但却ssh不了的原因
+https://blog.csdn.net/u013042928/article/details/79225777
+
+
+https://blog.csdn.net/weixin_30454481/article/details/97407287?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.channel_param&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.channel_param
+
+
+https://blog.csdn.net/u011483095/article/details/79976365?utm_medium=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromMachineLearnPai2-1.channel_param&depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromMachineLearnPai2-1.channel_param
+
+
+
+最近遇到远程阿里云服务器可以ping通，但ssh连接不上的问题，分析过程如下。
+1.检查远程服务器的sshd服务是否正常，检查结果是没问题，端口也正常运行。
+
+2、查看SSH是否安装。
+　　输入命令：rpm -qa | grep ssh
+　　注：若没安装SSH则可输入：yum install openssh-server安装。
+　　
+　　3、启动SSH服务。
+　　输入命令：service sshd restart  重启SSH服务。
+　　命令：service sshd start 启动服务 |  命令：service sshd stop 停止服务 
+　　重启后可输入：netstat -antp | grep sshd 查看是否启动22端口（可略）。
+　　
+　　4、如何设置SSH服务为开机启动？
+　　输入命令：chkconfig sshd on 即可。
+　　注：若是chkconfig sshd off则禁止SSH开机启动。
+[root@pcp023611pcs ~]# service sshd restart
+Redirecting to /bin/systemctl restart sshd.service
+
+
+
+
+2.用tcpdump src host xxx.xxx.xxx.xx进行抓包，发现有收到客户端的包，说明sshd服务和基本连接都没问题
+3.怀疑和以前遇到的阿里云服务器MTU值要求比较低有关，用命令修改MTU值就能连上远程服务器了。
+sudo ip link set dev eth0 mtu 1200
+
+
+
+--------------------------------------------------
+CentOS7修改主机名的三种方法
+https://www.cnblogs.com/isme-zjh/p/11552928.html
+
+
+Centos6主机名配置
+https://www.cnblogs.com/pzzning/p/6165271.html
+
